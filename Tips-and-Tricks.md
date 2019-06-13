@@ -20,3 +20,15 @@ as you can make it const e.g;
            default: str = "-1"; break;  <br />
       }   <br />
 ***
+
+### Good
+
+const std::string str = [&](){   <br />
+ switch(myInt)  <br />
+      {      <br />
+           case 0: return "0"; <br />
+           case 1: return "1";  <br />
+           default: return "-1"; <br />
+      }   <br />
+}();   <br />
+***
