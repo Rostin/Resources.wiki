@@ -10,10 +10,13 @@ If you need to assign a value to a variable using an if-else / switch statement,
 as you can make it const e.g;
 
 ### Bad
-`    std::string str; <br/>
-     switch(myInt) <br/> 
-     {    <br/>
-          case 0: str = "0"; break;  <br/>
-          case 1: str = "1"; break;   <br/>
-          default: str = "-1"; break; <br/>
-     }`   <br/>
+    
+***
+ `std::string str;
+      switch(myInt)
+      {    <br/>
+           case 0: str = "0"; break;
+           case 1: str = "1"; break;
+           default: str = "-1"; break;
+      }`
+***
