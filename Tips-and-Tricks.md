@@ -8,7 +8,7 @@
 
 * base class destructors should be declared either public and virtual, or protected and nonvirtual.
 
-*In accord with [THIS](http://www.gotw.ca/publications/mill18.htm) rule by Herb Sutter, the destructor of `Base` should be either virtual or protected. 
+* In accord with [THIS](http://www.gotw.ca/publications/mill18.htm) rule by Herb Sutter, the destructor of `Base` should be either virtual or protected. 
 
 * If you need to assign a value to a variable using an if-else / switch statement, try and use a self invoking lambda instead, as you can make it const e.g;
 
