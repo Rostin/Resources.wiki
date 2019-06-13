@@ -3,3 +3,17 @@
 * `asm volatile("" : : "r,m"(my_var) : "memory");` replace my_var with your variable to avoid compiler optimization
 
 * `grep -rnw . -e "text"` search for "text" in all files and folders 
+
+# C++ tricks
+
+If you need to assign a value to a variable using an if-else / switch statement, try and use a self invoking lambda instead,
+as you can make it const e.g;
+
+### Bad
+`std::string str;
+ switch(myInt)
+{ 
+case 0: str = "0"; break;
+case 1: str = "1"; break;
+default: str = "-1"; break;
+}`
