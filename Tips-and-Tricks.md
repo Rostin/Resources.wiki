@@ -6,6 +6,8 @@
 
 * `asm volatile("" : : "r,m"(my_var) : "memory");` replace my_var with your variable to avoid compiler optimization
 
+* base class destructors should be declared either public and virtual, or protected and nonvirtual.
+
 * If you need to assign a value to a variable using an if-else / switch statement, try and use a self invoking lambda instead, as you can make it const e.g;
 
 ### Bad
