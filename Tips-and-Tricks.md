@@ -12,23 +12,23 @@ as you can make it const e.g;
 ### Bad
     
 ***
- std::string str; <br />
-      switch(myInt)  <br />
-      {      <br />
-           case 0: str = "0"; break;  <br />
-           case 1: str = "1"; break;  <br />
-           default: str = "-1"; break;  <br />
-      }   <br />
+ `std::string str;` <br />
+      `switch(myInt)`  <br />
+      `{`      <br />
+           `case 0: str = "0"; break;`  <br />
+           `case 1: str = "1"; break;`  <br />
+           `default: str = "-1"; break;`  <br />
+      `}`   <br />
 ***
 
 ### Good
 
-const std::string str = \[&\](){   <br />
- switch(myInt)  <br />
-      {      <br />
-           case 0: return "0"; <br />
-           case 1: return "1";  <br />
-           default: return "-1"; <br />
-      }   <br />
-}();   <br />
+`const std::string str = \[&\](){ `  <br />
+ `switch(myInt)`  <br />
+      `{ `     <br />
+          ` case 0: return "0";` <br />
+           `case 1: return "1";` <br />
+           `default: return "-1";` <br />
+      `}`  <br />
+`}();`   <br />
 ***
