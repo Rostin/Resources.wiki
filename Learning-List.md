@@ -15,3 +15,4 @@
 * https://github.com/lefticus/cppbestpractices
 * https://github.com/isocpp/CppCoreGuidelines
 * https://regex101.com/
+* https://regexr.com/
