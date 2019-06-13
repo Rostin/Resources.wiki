@@ -12,3 +12,5 @@
 * https://people.freebsd.org/~lstewart/articles/cpumemory.pdf
 * https://www.youtube.com/channel/UCuCjADS4u3uJDTqUaG0H9dA
 * https://www.youtube.com/playlist?list=PLs3KjaCtOwSZ2tbuV1hx8Xz-rFZTan2J1
+* https://github.com/lefticus/cppbestpractices
+* https://github.com/isocpp/CppCoreGuidelines
