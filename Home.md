@@ -10,3 +10,5 @@
 * https://github.com/xavierd/clang_complete
 * https://github.com/rhysd/vim-clang-format/blob/master/README.md
 * https://people.freebsd.org/~lstewart/articles/cpumemory.pdf
+* https://www.youtube.com/channel/UCuCjADS4u3uJDTqUaG0H9dA
+* https://www.youtube.com/playlist?list=PLs3KjaCtOwSZ2tbuV1hx8Xz-rFZTan2J1
