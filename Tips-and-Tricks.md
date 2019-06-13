@@ -23,7 +23,7 @@ as you can make it const e.g;
 
 ### Good
 
-`const std::string str = \[&\](){ `  <br />
+`const std::string str = [&](){ `  <br />
  `switch(myInt)`  <br />
       `{ `     <br />
           ` case 0: return "0";` <br />
