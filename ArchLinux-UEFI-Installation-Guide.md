@@ -21,6 +21,7 @@ Next we need to format the newly created partitions, replace <> with storage spa
 * `mount <root> /mnt`
 * `mkdir /mnt/home`
 * `mount <home> /mnt/home` 
+* `lsblk` to list mounting points
 
 ## Enabling wi-fi
 
