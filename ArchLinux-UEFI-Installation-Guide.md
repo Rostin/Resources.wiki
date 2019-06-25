@@ -6,7 +6,7 @@
 * `fdisk -l`
 * `cfdisk </dev/name>`
 
-Choose **gpt ** from the list and create the following partitions:    
+Choose **gpt** from the list and create the following partitions:    
 
 
 
