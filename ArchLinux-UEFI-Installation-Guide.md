@@ -11,7 +11,8 @@ Choose **gpt** from the list and create the following partitions:
 * root (I use 100GB)
 * home (I use the rest of my storage space [500GB])
 
-Next we need to format the newly created partitions, replace <> with storage space location `fdisk -l`
+Next we need to format the newly created partitions, replace <> with storage space location    
+* `fdisk -l`
 * `mkfs.fat -F32 <boot>`
 * `mkfs.ext4 <root>`
 * `mkfs.ext4 <home>`
