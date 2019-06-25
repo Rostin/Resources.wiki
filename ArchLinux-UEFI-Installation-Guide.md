@@ -43,6 +43,13 @@ Next we need to format the newly created partitions, replace <> with storage spa
 * `mount <efi?boot> /boot/efi`
 * `lsblk` check mounting point
 * `grub-install --target=x86_64-efi --bootloader-id=GRUB --efi-directory=/boot/efi`
+* `grub-mkconfig -o /boot/grub/grub.cfg`
+* `mkdir /boot/efi/EFI/BOOT`
+* `cp /boot/efi/EFI/GRUB/grubx64.efi /boot/efi/EFI/BOOT/BOOTX64.EFI`
+* `nano /boot/efi/startup.nsh` and add    
+`bcf boot add 1 fs0:\EFI\GRUB\grubx64.efi "My GRUB bootloader"`    
+`exit`     
+
 
 
 ## Enabling wi-fi
