@@ -27,6 +27,7 @@ Next we need to format the newly created partitions, replace <> with storage spa
 
 * `pacstrap -i /mnt base base-devel`
 * `genfstab -U -p /mnt >>/mnt/etc/fstab`
+* `arch-chroot /mnt /bin/bash`
 
 ## Enabling wi-fi
 
