@@ -30,7 +30,10 @@ Next we need to format the newly created partitions, replace <> with storage spa
 * `arch-chroot /mnt /bin/bash`
 * `nano /etc/locale.gen` Find your language and uncomment
 * `locale-gen`
-* `ln -sf /usr/share/zoneinfo/Europe/London`
+* `ln -sf /usr/share/zoneinfo/Europe/London /etc/localtime`
+* `hwclock --systohc --utc`
+* `echo <pcName> > /etc/hostname`
+* `nano /etc/hosts` here add `127.0.1.1 localhost.localdomain <pcName>`
 
 
 ## Enabling wi-fi
