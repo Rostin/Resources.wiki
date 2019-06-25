@@ -23,6 +23,11 @@ Next we need to format the newly created partitions, replace <> with storage spa
 * `mount <home> /mnt/home` 
 * `lsblk` to list mounting points
 
+### Installation
+
+* `pacstrap -i /mnt base base-devel`
+* Select all
+
 ## Enabling wi-fi
 
 ### NetworkManager
