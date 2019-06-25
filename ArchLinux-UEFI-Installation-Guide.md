@@ -34,6 +34,15 @@ Next we need to format the newly created partitions, replace <> with storage spa
 * `hwclock --systohc --utc`
 * `echo <pcName> > /etc/hostname`
 * `nano /etc/hosts` here add `127.0.1.1 localhost.localdomain <pcName>`
+* `127.0.1.1` can be replaced with static ip address
+* `pacman -S networkmanager`
+* `systemctl enable NetworkManager`
+* `passwd` type your root password
+* `pacman -S grub efibootmgr`
+* `mkdir /boot/efi`
+* `mount <efi?boot> /boot/efi`
+* `lsblk` check mounting point
+* `grub-install --target=x86_64-efi --bootloader-id=GRUB --efi-directory=/boot/efi`
 
 
 ## Enabling wi-fi
