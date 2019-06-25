@@ -80,3 +80,50 @@ Next we need to format the newly created partitions, replace <> with storage spa
 * `nmcli r wifi on`
 * `nmcli d wifi list`
 * `nmcli d wifi connect <name> password <password>`
+
+## Desktop Environments 
+
+### xfce
+* `"exec startxfce4"`
+* `sudo pacman -S xfce4`
+
+### gnome
+* `"exec gnome-session"`
+* `sudo pacman -S gnome`
+
+### cinnamon
+* `"exec cinnamon-session"`
+* `sudo pacman -S cinnamon`
+
+### mate
+* `"exec mate-session"`
+* `sudo pacman -S mate`
+
+### unity
+* `"exec unity"`
+* Unity installation is tricky - see Arch Linux Wiki
+
+### Budgie
+* `"export XDG_CURRENT_DESKTOP=Budgie:GNOME"`
+* `"exec budgie-desktop"`
+* `sudo pacman -S budgie-desktop`
+
+### openbox
+* `"exec openbox-session"`
+* `sudo pacman -S openbox`
+
+### i3
+* `"exec i3"`
+* `sudo pacman -S i3`
+
+### awesome
+* `"exec awesome"`
+* `sudo pacman -S awesome`
+
+### deepin
+* `"exec startdde"`
+* `sudo pacman -S deepin`
+
+### LXDE
+* `"exec startlxde"`
+* `sudo pacman -S lxde`
