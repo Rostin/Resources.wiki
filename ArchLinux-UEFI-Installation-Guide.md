@@ -49,6 +49,10 @@ Next we need to format the newly created partitions, replace <> with storage spa
 * `nano /boot/efi/startup.nsh` and add    
 `bcf boot add 1 fs0:\EFI\GRUB\grubx64.efi "My GRUB bootloader"`    
 `exit`     
+* `exit`
+* `umount -R /mnt`
+* `reboot` and unplug installation drive
+* Login with `root` and your root password
 
 
 
