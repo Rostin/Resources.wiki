@@ -132,6 +132,13 @@ Next we need to format the newly created partitions, replace <> with storage spa
 * `nmcli d wifi list`
 * `nmcli d wifi connect <name> password <password>`
 
+## C++ Development environment
+
+* `sudo pacman -S clang`
+* `sudo pacman -S lldb`
+* `sudo pacman -S g++`
+* `sudo pacman -S gdb`
+
 ## Desktop Environments 
 
 ### xfce
