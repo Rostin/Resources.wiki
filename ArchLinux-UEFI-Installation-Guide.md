@@ -28,6 +28,10 @@ Next we need to format the newly created partitions, replace <> with storage spa
 * `pacstrap -i /mnt base base-devel`
 * `genfstab -U -p /mnt >>/mnt/etc/fstab`
 * `arch-chroot /mnt /bin/bash`
+* `nano /etc/locale.gen` Find your language and uncomment
+* `locale-gen`
+* `ln -sf /usr/share/zoneinfo/Europe/London`
+
 
 ## Enabling wi-fi
 
