@@ -105,7 +105,7 @@ Next we need to format the newly created partitions, replace <> with storage spa
 * `sudo pacman -S ufw`
 * `sudo ufw enable`
 * `sudo ufw status verbose`
-* `udo systemctl enable ufw.service`
+* `sudo systemctl enable ufw.service`
 * Reboot and check status again
 
 ### Optimize pacman's database access speeds
