@@ -1,6 +1,14 @@
 # Arch linux installation
 
 ## Installation
+### Partitioning
+
+* `fdisk -l`
+* `cfdisk </dev/name>`
+
+Choose **gpt ** from the list and create the following partitions:    
+
+
 
 
 
