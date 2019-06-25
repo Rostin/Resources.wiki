@@ -136,7 +136,7 @@ Next we need to format the newly created partitions, replace <> with storage spa
 
 * `sudo pacman -S clang`
 * `sudo pacman -S lldb`
-* `sudo pacman -S g++`
+* `sudo pacman -S gcc`
 * `sudo pacman -S gdb`
 * `sudo pacman -S git`
 * `sudo pacman -S cmake`
