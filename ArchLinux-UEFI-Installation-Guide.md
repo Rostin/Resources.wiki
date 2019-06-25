@@ -68,7 +68,29 @@ Next we need to format the newly created partitions, replace <> with storage spa
 * If sddm doesn't start, make sure to force dedicated GPU from BIOS.
 * Sometimes Nvida might require a system sleep to give it time to load.
 
+## Thing to do after installation
 
+### Install LTS kernel
+
+* Check current kernel with `umane -r`
+* `sudo pacman -S linux-lts`
+* `sudo grub-mkconfig -o /boot/grub/grub.cfg`
+* Reboot and check which kernel is in use with `uname -r`
+* `sudo pacman -Rs linux` to remove non-lts kernel
+
+### Install Microcode
+
+* `sudo pacman -S intel-ucode`
+* `sudo grub-mkconfig -o /boot/grub/grub.cfg`
+* For AMD processors install linux-firmware package.
+
+### Disable GRUB delay
+
+* Add the following to `/etc/default/grub`:
+* `# achieve the fastest possible boot:`
+* `GRUB_FORCE_HIDDEN_MENU="true"`
+* Then put file 31_hold_shift to /etc/grub.d/.
+* The file is available in the repository
 
 
 
