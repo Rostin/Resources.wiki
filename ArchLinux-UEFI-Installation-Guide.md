@@ -138,6 +138,8 @@ Next we need to format the newly created partitions, replace <> with storage spa
 * `sudo pacman -S lldb`
 * `sudo pacman -S g++`
 * `sudo pacman -S gdb`
+* `sudo pacman -S git`
+* `sudo pacman -S cmake`
 
 ## Desktop Environments 
 
