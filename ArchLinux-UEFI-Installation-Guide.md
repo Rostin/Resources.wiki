@@ -17,7 +17,10 @@ Next we need to format the newly created partitions, replace <> with storage spa
 * `mkfs.ext4 <root>`
 * `mkfs.ext4 <home>`
 
-
+### Mounting root and home
+* `mount <root> /mnt`
+* `mkdir /mnt/home`
+* `mount <home> /mnt/home` 
 
 ## Enabling wi-fi
 
