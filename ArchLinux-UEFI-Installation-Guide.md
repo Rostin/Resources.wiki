@@ -57,7 +57,19 @@ Next we need to format the newly created partitions, replace <> with storage spa
 * `passwd <username>` and create password
 * `EDITOR=nano visudo` and uncomment `%wheel ALL=(ALL) ALL`
 * `exit`
-* login as <username>
+* login as `<username>`
+* `sudo pacman -S pulseaudio pulseaudio-alsa xorg xorg-xinit` choose option depending on GPU
+* I choose to install plasma-desktop
+* `echo "exec startkde" > ~/.xinitrc`
+* `sudo pacman -S plasma-desktop`
+* `sudo pacman -S konsole dolphin firefox kate`
+* `sudo pacman -S sddm`
+* `sudo systemctl enable sddm.service`
+* `reboot`
+* If sddm doesn't start, make sure to force dedicated GPU from BIOS.
+* Sometimes Nvida might require a system sleep to give it time to load.
+
+
 
 
 
