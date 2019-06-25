@@ -92,6 +92,32 @@ Next we need to format the newly created partitions, replace <> with storage spa
 * Then put file 31_hold_shift to /etc/grub.d/.
 * The file is available in the repository
 
+* Make it executable, and regenerate the grub configuration:    
+* `sudo chmod a+x /etc/grub.d/31_hold_shift`
+* `sudo grub-mkconfig -o /boot/grub/grub.cfg`
+
+### Install some key packages
+
+* `sudo pacman -S adobe-source-sans-pro-fonts aspell-en enchant gst-libav gst-plugins-good hunspell-en icedtea-web jre8-openjdk languagetool libmythes mythes-en pkgstats ttf-anonymous-pro ttf-bitstream-vera ttf-dejavu ttf-droid ttf-gentium ttf-liberation ttf-ubuntu-font-family`
+
+### Set up firewall
+
+* `sudo pacman -S ufw`
+* `sudo ufw enable`
+* `sudo ufw status verbose`
+* `udo systemctl enable ufw.service`
+* Reboot and check status again
+
+### Optimize pacman's database access speeds
+
+* `sudo pacman-optimize`
+
+###  Check for errors
+
+* `sudo systemctl --failed`
+* `sudo journalctl -p 3 -xb`
+
+
 
 
 ## Enabling wi-fi
