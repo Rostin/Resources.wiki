@@ -53,6 +53,11 @@ Next we need to format the newly created partitions, replace <> with storage spa
 * `umount -R /mnt`
 * `reboot` and unplug installation drive
 * Login with `root` and your root password
+* `useradd -m -g users -G wheel -s /bin/bash <username>`
+* `passwd <username>` and create password
+* `EDITOR=nano visudo` and uncomment `%wheel ALL=(ALL) ALL`
+* `exit`
+* login as <username>
 
 
 
