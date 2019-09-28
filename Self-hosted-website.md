@@ -1,6 +1,6 @@
 # Step 1: Get a server or a VM (I use raspberry pi).
 
--raspberry pi 4B 
+-raspberry pi 4B      
 -OS: raspbian buster
 
 
