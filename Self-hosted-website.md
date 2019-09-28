@@ -188,3 +188,7 @@ If you have subdomains, chances are you don’t want to have to route every subd
 `}`        
 
 Restart nginx, and you’ll automatically route subdomains to the same-named subfolder.        
+
+
+Credit: 
+https://medium.com/@jgefroh/a-guide-to-using-nginx-for-static-websites-d96a9d034940
