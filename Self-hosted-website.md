@@ -13,8 +13,8 @@ For the purposes of this guide, we’ll use the domain name rostin.co.uk and the
 
 ssh into your server and use your favorite package manager to install NGINX. If using Ubuntu, you can run:
 
-`sudo apt-get update`
-`sudo apt-get install nginx`
+`sudo apt-get update`          
+`sudo apt-get install nginx`      
 
 # Step 4: Move your website’s static files to the server
 
@@ -23,7 +23,7 @@ By default, NGINX expects your static files to be in a specific directory (which
 Create a directory in /var/www/ called rostin.co.uk. This is where your static website’s files will go.
 Copy your website’s static files into that folder. You can use the scp command from your local machine. cd into your website’s directory and run:
 
-`scp -r * root@198.199.103.100:/var/www/rostin.co.uk`
+`scp -r * root@198.199.103.100:/var/www/rostin.co.uk`      
 
 Be sure to replace the 198.199.103.100 and rostin.co.uk with values appropriate to you.
 If you don’t have a website just yet, you can create a file called index.html with some “Coming soon” text as a placeholder.
@@ -38,35 +38,36 @@ sites-enabled contains links to the configuration files that NGINX will actually
 What we’re going to do is create a configuration file in sites-available, and then create a symbolic link (a pointer) to that file in sites-enabled to actually tell NGINX to run it.
 Create a file called rostin.co.uk in the sites-available directory and add the following text to it:
 
-`server {`
-  `listen 80 default_server;`
-  `listen [::]:80 default_server;`
-  `root /var/www/rostin.co.uk;`
-  `index index.html;`
-  `server_name rostin.co.uk www.rostin.co.uk;`
-  `location / {`
-    `try_files $uri $uri/ =404;`
-  `}`
-`}`
+`server {`         
+  `listen 80 default_server;`              
+  `listen [::]:80 default_server;`           
+  `root /var/www/rostin.co.uk;`              
+  `index index.html;`              
+  `server_name rostin.co.uk www.rostin.co.uk;`              
+  `location / {`          
+    `try_files $uri $uri/ =404;`               
+  `}`                
+`}`            
+            
+Be sure to replace rostin.co.uk with your actual domain name.             
+This file tells NGINX several things:               
+Deliver files from the folder /var/www/rostin.co.uk           
+The main index page is called index.html.            
+Requests that are requesting rostin.co.uk should be served by this server block.                
+Note the www is also listed separately. This tells nginx to also route requests starting with www to the site. There’s actually nothing special about the www — it’s treated like any other subdomain.                  
+Now that the file is created, we’ll add it to the sites-enabled folder to tell NGINX to enable it. The syntax is as follows:                 
 
-Be sure to replace rostin.co.uk with your actual domain name.
-This file tells NGINX several things:
-Deliver files from the folder /var/www/rostin.co.uk
-The main index page is called index.html.
-Requests that are requesting rostin.co.uk should be served by this server block.
-Note the www is also listed separately. This tells nginx to also route requests starting with www to the site. There’s actually nothing special about the www — it’s treated like any other subdomain.
-Now that the file is created, we’ll add it to the sites-enabled folder to tell NGINX to enable it. The syntax is as follows:
+`ln -s <SOURCE_FILE> <DESTINATION_FILE>`               
+`The actual syntax will look like:`                
+`ln -s /etc/nginx/sites-available/rostin.co.uk /etc/nginx/sites-enabled/rostin.co.uk`             
 
-`ln -s <SOURCE_FILE> <DESTINATION_FILE>`
-`The actual syntax will look like:`
-`ln -s /etc/nginx/sites-available/rostin.co.uk /etc/nginx/sites-enabled/rostin.co.uk`
+Now, if you were to restart NGINX you should see your site!             
 
-Now, if you were to restart NGINX you should see your site!
+`sudo systemctl restart nginx`                 
 
-`sudo systemctl restart nginx`
-
-If it gives you an error, there’s likely a syntax error. You can stop here if you’d like, but you can also continue for some more optimisation.
-Enable HTTPS
+If it gives you an error, there’s likely a syntax error. You can stop here if you’d like, but you can also continue for some more optimisation.          
+       
+# Enable HTTPS                  
 
 ## Step 1: Acquire an SSL cert
 
