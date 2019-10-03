@@ -40,5 +40,5 @@
 
 
 
-`sudo iptables -I INPUT 1 -i lo -p tcp --dport 8090 -j ACCEPT`
+`sudo iptables -I INPUT 1 -i lo -p tcp --dport 8090 -j ACCEPT`           
 `sudo /sbin/iptables -A INPUT -p tcp --destination-port 8888 -j DROP`
