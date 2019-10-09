@@ -100,7 +100,6 @@ To build press Ctrl+shift+b
 
 To run gdb press F5         
 
-To change target ESP comment and uncomment in tasks.json         
 
 
 
