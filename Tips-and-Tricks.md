@@ -1,6 +1,8 @@
 # List of useful tricks:
 
 * `grep -rnw . -e "text"` search for "text" in all files and folders 
+* `grep -rl 'windows' ./ | xargs sed -i 's/windows/linux/g'` search in all files and replace windows with linux
+
 
 # C++ tips & tricks
 
